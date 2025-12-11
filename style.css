@@ -1,0 +1,80 @@
+body {
+  font-family: "Geom", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 12;
+  font-style: normal;
+  background-color: ghostwhite;
+  margin: 0;
+}
+
+.gallery-img {
+    max-width: 30vw;
+    height: 300px;
+    margin: 0 10px;
+}
+
+.gallery, .gallery-title {
+    display: flex;
+    justify-content: center;
+}
+
+.hero {
+    display: flex;
+    background-color: black;
+    color: white;
+}
+
+.hero img {
+    width: 50vw;
+}
+
+.hero div {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    margin: 30px;
+}
+
+footer p {
+    text-align: center;
+}
+
+header {
+    display: flex;
+    padding-left: 50px;
+}
+
+li {
+    list-style-type: none;
+    margin: 0 30px;
+}
+
+a {
+    text-decoration: none;
+    color: black;
+}
+
+a:hover {
+    color: rgb(80, 31, 171) !important;
+    transition:ease-in-out 0.2s;
+}
+
+li:hover {
+    
+    transform: scale(1.05);
+    transition:ease-in-out 0.2s;
+}
+
+ul {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+}
+
+
+
